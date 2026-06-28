@@ -1,3 +1,5 @@
+//Cadastro de produtos
+
 const produtos = [];
 
 const formulario = document.getElementById("formProduto");
